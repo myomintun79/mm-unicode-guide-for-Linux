@@ -1,6 +1,10 @@
 # mm-unicode-guide-for-Linux
 This is Myanmar Unicode Installation Guide for Linux
 
+# Keymagic 3.xxx
+https://github.com/thantthet/keymagic-3/releases/ \
+https://github.com/thantthet/keymagic-3
+
 # Keymagic
   Download ibus-keymagic and install it\
   sudo dpkg -i ibus-keymagic*.deb
