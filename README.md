@@ -5,6 +5,12 @@ This is Myanmar Unicode Installation Guide for Linux
 https://github.com/thantthet/keymagic-3/releases/ \
 https://github.com/thantthet/keymagic-3
 
+# LibreOffice မှာ Pyidaungsu (ပြည်ထောင်စု) Font ကို Default Font အဖြစ် သတ်မှတ်ထားခြင်း
+1. LibreOffice Writer ကိုဖွင့်ပါ။ \
+2. Menu မှ Tools → Options ကိုသွားပါ။ \ 
+3. ဘယ်ဘက် Menu မှ LibreOffice Writer → Basic Fonts (Western) ကိုရွေးပါ။ \ 
+4. Font တွေကို Pyidaungsu ပြောင်းပါ။
+
 # Keymagic
   Download ibus-keymagic and install it\
   sudo dpkg -i ibus-keymagic*.deb
